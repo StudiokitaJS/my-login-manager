@@ -1,7 +1,7 @@
 'use strict';
 
 // Naikkan versi cache setiap kali aturan cache atau aset inti berubah.
-const CACHE_NAME = 'mybudget-pwa-v24-salary-fix-20261201';
+const CACHE_NAME = 'mybudget-pwa-v25-salary-horizontal-20261204';
 const CACHE_PREFIX = 'mybudget-pwa-';
 const APP_SHELL = [
   './',
@@ -9,7 +9,7 @@ const APP_SHELL = [
   './manifest.webmanifest',
   './icons/icon.svg',
   './css/style.css?v=convert-manual-20261115',
-  './js/app.js?v=salary-ui-fix-20261201',
+  './js/app.js?v=salary-horizontal-20261204',
   './js/page-shell.js?v=home-grid-3x9-20261107'
 ];
 
