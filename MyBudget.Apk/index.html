@@ -170,7 +170,7 @@
     async function startApp() {
       try {
         const pages = await Promise.all(pageFiles.map(async (path) => {
-          const response = await fetch(path + '?v=salary-horizontal-20261204');
+          const response = await fetch(path + '?v=salary-hide-edit-hint-20261204');
           if (!response.ok) {
             throw new Error('Gagal memuat ' + path + ' (HTTP ' + response.status + ')');
           }
@@ -181,7 +181,7 @@
         history.replaceState({ mybudgetPage: 'home' }, '', location.pathname + '#home');
 
         try {
-          await import('./js/app.js?v=salary-horizontal-20261204');
+          await import('./js/app.js?v=salary-hide-edit-hint-20261204');
         } catch (error) {
           throw new Error('JavaScript aplikasi bermasalah: ' + (error.message || error));
         }
